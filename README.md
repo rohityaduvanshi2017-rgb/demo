@@ -3,4 +3,4 @@ demo
 
 hi this is new file
 
-changes done to 1
+changes done to 1 (conclict situation)
